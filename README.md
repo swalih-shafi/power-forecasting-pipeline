@@ -4,7 +4,7 @@
 
 A daily forecasting pipeline that produces fair value estimates for the German power market (DE-LU bidding zone). The system ingests public data, generates Day-Ahead price forecasts, and translates them into prompt curve trading views. The main output is a PDF trading report with fair values, directional bias, and AI-generated market commentary.
 
----
+
 
 ## 2. Project Structure
 
@@ -23,7 +23,7 @@ FPV/
 └── logs/                   # Execution logs
 ```
 
----
+
 
 ## 3. Data Sources
 
@@ -56,7 +56,7 @@ GET /api?documentType=A75&processType=A16&in_Domain={EIC}&periodStart={YYYYMMDDH
 
 Where `{EIC}` for Germany is `10Y1001A1001A83F`.
 
----
+
 
 ## 4. Setup Instructions
 
@@ -80,7 +80,7 @@ python setup.py
 - `ENTSOE_API_KEY` required. Get one free at [transparency.entsoe.eu](https://transparency.entsoe.eu/)
 - `OPENAI_API_KEY` optional. Used for AI market commentary. Falls back to template if not provided.
 
----
+
 
 ## 5. Running the Pipeline
 
@@ -96,7 +96,7 @@ python run.py
 5. AI commentary is generated (if API key configured)
 6. Outputs are written to `outputs/` and archived to `archives/`
 
----
+
 
 ## 6. Outputs
 
@@ -111,7 +111,7 @@ python run.py
 - Same-day reruns overwrite in place
 - Supporting files are always overwritten
 
----
+
 
 ## 7. Notes
 
